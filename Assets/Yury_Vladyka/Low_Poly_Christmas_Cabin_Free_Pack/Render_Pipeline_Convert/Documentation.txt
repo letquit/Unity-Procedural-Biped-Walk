@@ -1,0 +1,52 @@
+Welcome!
+
+All models are pre-configured for the Universal Render Pipeline (URP) by default. This means that when you open a project, everything is already configured and ready to use with the URP.
+However, I also provide tools for converting your project to the Built-In format.
+
+In the Render Pipeline Convert folder, you will find two Unity packages:
+- Built-In_source.unitypackage
+- URP_source.unitypackage
+
+These packages automatically convert all shaders and materials in your project to the appropriate render pipeline.
+
+1. Switching to the Built-In Render Pipeline
+If you want to switch your project from URP to Built-In:
+- Open your project in Unity.
+- Navigate to the Assets/Render Pipeline Convert folder.
+- Double-click Built-In_source.unitypackage.
+- Click Import to apply the conversion.
+
+2. Switching to HDRP
+If you prefer to use the High Definition Render Pipeline (HDRP):
+- Open your project in Unity.
+- Go to Assets/Render_Pipeline_Convert.
+- Double-click HDRP_source.unitypackage.
+- Click Import to begin the conversion.
+This package updates your materials and shaders to HDRP-compatible versions and configures the project accordingly.
+
+This package will replace the URP shaders with the built-in versions for all materials and adjust the project settings accordingly.
+
+3. Reverting to the URP (if needed)
+If you ever want to revert to the URP:
+- Open your project in Unity.
+- Go to Assets/Render Pipeline Convert.
+- URP_source.unitypackage.
+- Click Import.
+
+This will revert all materials and rendering settings to the URP.
+
+Additional manual installation options (if you prefer manual installation)
+
+Installing the URP manually:
+- Open Unity.
+- Go to Window > Package Manager.
+- Install Universal RP in the Unity registry.
+- Use Window > Rendering > Render Pipeline Converter to update the materials and settings from the built-in ones to the URP.
+
+If you need HDRP
+
+Installing HDRP manually:
+- Open Unity.
+- Go to Window > Package Manager.
+- Install High Definition RP.
+— Use the menu "Window > Rendering > HDRP Wizard," scroll to "Convert all embedded materials to HDRP," and click "Continue" (back up your project first).
